@@ -1,0 +1,36 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+
+# Environment variables & secrets (NEVER commit real credentials!)
+.env
+*.pem
+*.key
+
+# Local SQLite database used for local testing
+*.db
+*.sqlite3
+
+# Terraform state & local provider cache
+# Note: Terraform state files can contain plain-text database passwords,
+# so we always exclude them from Git and use an S3 backend in production.
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+!*.tfvars.example
+
+# Ansible retry files
+*.retry
+
+# macOS & IDE files
+.DS_Store
+.vscode/
+.idea/
